@@ -10,6 +10,7 @@ if __name__=='__main__':
     shutil.copytree(args.home.resolve(),home)
     (home/'robots/robot.database').unlink(missing_ok=True)
     data=home/'robots/lutbot/LearningTank.data'
+    data.mkdir(parents=True, exist_ok=True)
     for seed in range(5):
         (data/'config.properties').write_text(f'seed={10000+seed}\nepsilon=0\nalgorithm=q\nintermediate=true\nlearning=false\nresume=false\n')
         cmd=['java']+JAVA_FLAGS+['-cp',str(home/'libs/robocode.jar')+os.pathsep+str(args.runner.resolve()),

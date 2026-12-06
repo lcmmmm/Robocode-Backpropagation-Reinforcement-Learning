@@ -1,28 +1,10 @@
-# CPEN 502 Part 2 測試與報告編譯步驟
+# CPEN 502 Part 2 執行與測試
 
-以下以 Windows PowerShell 為例。ZIP 解壓後，先進入 CPEN502_Part2 資料夾。
+以下以 Windows PowerShell 為例。ZIP 解壓後，先進入 part2 資料夾。
 
-## 1. 只編譯報告
+## 1. 開始前
 
-CPEN502_Part2_Report.tex 已內嵌報告的文字、表格與程式碼附錄；五張圖仍位於 figures/，所以請保留這個資料夾。
-
-### Overleaf
-
-1. New Project → Upload Project，上傳本 ZIP。
-2. 將 Main document 設為 CPEN502_Part2_Report.tex。
-3. Compiler 選 pdfLaTeX，按 Recompile。
-4. 目前版本應產生 19 頁報告。
-
-### 本機 LaTeX
-
-在含有 CPEN502_Part2_Report.tex 與 figures/ 的資料夾執行：
-
-```powershell
-pdflatex -interaction=nonstopmode -halt-on-error CPEN502_Part2_Report.tex
-pdflatex -interaction=nonstopmode -halt-on-error CPEN502_Part2_Report.tex
-```
-
-需安裝含 geometry、amsmath、amssymb、booktabs、array、graphicx、xcolor、listings、float、hyperref、caption 的 LaTeX 環境。第二次編譯用於更新圖表編號與交叉引用。編譯不需要執行 Robocode。
+在 part2 資料夾開啟 PowerShell。使用現成結果時可直接執行 `python analyze.py`，重新對戰才需要 Classic Robocode。
 
 ## 2. 環境準備
 
@@ -108,9 +90,6 @@ python run_experiments.py --home "$env:ROBOCODE_HOME" --runner .\runner --seeds 
 python run_experiments.py --home "$env:ROBOCODE_HOME" --runner .\runner --seeds 5 --rounds 800 --evaluation 200 --jobs 3
 python run_baseline.py --home "$env:ROBOCODE_HOME" --runner .\runner
 python analyze.py
-python make_report_stats.py
-pdflatex -interaction=nonstopmode -halt-on-error report.tex
-pdflatex -interaction=nonstopmode -halt-on-error report.tex
 ```
 
 若電腦資源不足，可將 --jobs 3 改為 --jobs 1；這只改變同時執行的實驗數量。
@@ -124,9 +103,7 @@ pdflatex -interaction=nonstopmode -halt-on-error report.tex
 - summary.csv、summary.json。
 - figures/ 的五張圖，各含 PDF 與 PNG。
 - trained_lut/ 的五份基準條件完整 LUT CSV。
-- 更新後的 report.pdf。
 
-注意：完整重跑後請編譯 report.tex。它會讀入 make_report_stats.py 更新的表格及討論。CPEN502_Part2_Report.tex 是原報告的整合快照，方便獨立編輯與交付；它不會自動讀入重跑後的新數字。
 
 不同 JVM、Robocode 版本、CPU 排程及 skipped turns 可能讓重跑勝率不同，不能要求每次都逐位數相同；請以你重跑產生的 CSV 為準。
 
@@ -157,5 +134,4 @@ resume=true
 - javac 找不到：確認安裝 JDK 17 並將其 bin 加入 PATH。
 - Expected two robots 或找不到 SpinBot：確認 .class 位置，並重新編譯 sample/SpinBot.java。
 - ThreadManager cannot be null：不要在獨立程式直接呼叫 LUT.save；寫檔需在 Robocode 內執行。
-- Missing figures/*.pdf：請使用完整 ZIP，保留 figures/，並在報告主檔所在資料夾編譯。
 - Java 17 出現 SecurityManager deprecated 警告：這是本次舊版 Robocode 執行時可見的警告，請另外確認是否有 Exception 或實際測試失敗。
