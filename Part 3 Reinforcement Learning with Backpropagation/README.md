@@ -1,4 +1,4 @@
-# Part 3 · Reinforcement learning with backpropagation
+# Part 3 Reinforcement learning with backpropagation
 
 A neural network estimates action values for a Classic Robocode agent fighting `sample.SpinBot`. The agent uses the same six actions and rewards as the Part 2 lookup-table agent and learns from continuous state features. Run the following commands in PowerShell from this Part 3 directory. A short local path such as `C:\CPEN502_Part3` is convenient on Windows.
 
