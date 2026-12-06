@@ -1,0 +1,1017 @@
+Loaded net.sf.robocode.api
+Loaded net.sf.robocode.core
+Loading plugins from /workspace/scratch/22f3c4367645/output/part3/work/results/seed1/libs
+Loaded net.sf.robocode.ui.editor
+Loaded net.sf.robocode.battle
+Loaded net.sf.robocode.host
+Loaded net.sf.robocode.repository
+Loaded net.sf.robocode.ui
+Loaded net.sf.robocode.sound
+Initializing version check date.
+WARNING: A terminally deprecated method in java.lang.System has been called
+WARNING: System::setSecurityManager has been called by net.sf.robocode.host.security.RobocodeSecurityManager (file:/workspace/scratch/22f3c4367645/output/part3/work/results/seed1/libs/robocode.host-1.9.5.6.jar)
+WARNING: Please consider reporting this to the maintainers of net.sf.robocode.host.security.RobocodeSecurityManager
+WARNING: System::setSecurityManager will be removed in a future release
+ENGINE: Preparing battle...
+ENGINE: ----------------------
+ENGINE: Round 1 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 1 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 2 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 2 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 3 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 3 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 4 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 4 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 5 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 5 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 6 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 6 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 7 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 7 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 8 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 8 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 9 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 9 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 10 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 10 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 11 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 11 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 12 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 12 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 13 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 13 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 14 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 14 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 15 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 15 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 16 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 16 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 17 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 17 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 18 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 18 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 19 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 19 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 20 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 20 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 21 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 21 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 22 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 22 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 23 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 23 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 24 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 24 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 25 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 25 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 26 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 26 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 27 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 27 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 28 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 28 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 29 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 29 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 30 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 30 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 31 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 31 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 32 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 32 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 33 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 33 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 34 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 34 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 35 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 35 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 36 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 36 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 37 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 37 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 38 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 38 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 39 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 39 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 40 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 40 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 41 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 41 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 42 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 42 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 43 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 43 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 44 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 44 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 45 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 45 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 46 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 46 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 47 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 47 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 48 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 48 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 49 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 49 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 50 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 50 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 51 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 51 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 52 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 52 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 53 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 53 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 54 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 54 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 55 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 55 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 56 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 56 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 57 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 57 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 58 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 58 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 59 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 59 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 60 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 60 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 61 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 61 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 62 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 62 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 63 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 63 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 64 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 64 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 65 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 65 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 66 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 66 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 67 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 67 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 68 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 68 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 69 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 69 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 70 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 70 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 71 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 71 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 72 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 72 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 73 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 73 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 74 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 74 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 75 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 75 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 76 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 76 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 77 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 77 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 78 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 78 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 79 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 79 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 80 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 80 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 81 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 81 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 82 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 82 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 83 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 83 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 84 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 84 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 85 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 85 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 86 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 86 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 87 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 87 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 88 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 88 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 89 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 89 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 90 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 90 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 91 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 91 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 92 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 92 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 93 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 93 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 94 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 94 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 95 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 95 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 96 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 96 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 97 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 97 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 98 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 98 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 99 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 99 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 100 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 100 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 101 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 101 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 102 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 102 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 103 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 103 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 104 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 104 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 105 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 105 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 106 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 106 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 107 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 107 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 108 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 108 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 109 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 109 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 110 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 110 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 111 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 111 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 112 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 112 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 113 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 113 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 114 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 114 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 115 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 115 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 116 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 116 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 117 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 117 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 118 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 118 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 119 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 119 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 120 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 120 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 121 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 121 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 122 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 122 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 123 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 123 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 124 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 124 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 125 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 125 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 126 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 126 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 127 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 127 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 128 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 128 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 129 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 129 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 130 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 130 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 131 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 131 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 132 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 132 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 133 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 133 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 134 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 134 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 135 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 135 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 136 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 136 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 137 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 137 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 138 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 138 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 139 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 139 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 140 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 140 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 141 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 141 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 142 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 142 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 143 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 143 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 144 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 144 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 145 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 145 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 146 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 146 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 147 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 147 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 148 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 148 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 149 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 149 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 150 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 150 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 151 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 151 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 152 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 152 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 153 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 153 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 154 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 154 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 155 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 155 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 156 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 156 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 157 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 157 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 158 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 158 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 159 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 159 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 160 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 160 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 161 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 161 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 162 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 162 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 163 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 163 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 164 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 164 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 165 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 165 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 166 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 166 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 167 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 167 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 168 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 168 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 169 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 169 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 170 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 170 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 171 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 171 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 172 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 172 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 173 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 173 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 174 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 174 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 175 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 175 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 176 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 176 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 177 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 177 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 178 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 178 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 179 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 179 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 180 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 180 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 181 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 181 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 182 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 182 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 183 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 183 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 184 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 184 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 185 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 185 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 186 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 186 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 187 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 187 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 188 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 188 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 189 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 189 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 190 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 190 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 191 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 191 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 192 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 192 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 193 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 193 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 194 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 194 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 195 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 195 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 196 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 196 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 197 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 197 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 198 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 198 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 199 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 199 cleaning up.
+ENGINE: ----------------------
+ENGINE: Round 200 initializing..
+ENGINE: Let the games begin!
+ENGINE: ..
+ENGINE: Round 200 cleaning up.
+nnrobot.NeuralTank* score=30468 wins=155
+sample.SpinBot score=11163 wins=45

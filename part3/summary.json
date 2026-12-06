@@ -1,0 +1,285 @@
+{
+  "offline": {
+    "hidden": 16.0,
+    "lr": 0.01,
+    "momentum": 0.9,
+    "seed": 2.0,
+    "train_rmse": 1.49191461,
+    "val_rmse": 1.57386177,
+    "test_rmse": 1.58053747,
+    "mean_val_rmse": 1.57114638
+  },
+  "selected_epoch": 344,
+  "initial_eval": [
+    53.5,
+    55.00000000000001,
+    53.0
+  ],
+  "online": {
+    "warm_g095_n1": {
+      "gamma": 0.95,
+      "replay": 1,
+      "warm": true,
+      "train_win": 61.444444444444436,
+      "first100": 58.0,
+      "last100": 62.333333333333336,
+      "eval_win": 72.16666666666667,
+      "eval_sd": 2.5166114784235836,
+      "eval_by_seed": [
+        74.5,
+        72.5,
+        69.5
+      ],
+      "damage_advantage": 0.33919962382388075,
+      "damage_sd": 0.019715450509366815,
+      "mean_updates": 27.930000000000003,
+      "mean_backprop_ms": 0.09954868666666666
+    },
+    "cold_g095_n1": {
+      "gamma": 0.95,
+      "replay": 1,
+      "warm": false,
+      "train_win": 63.44444444444446,
+      "first100": 73.33333333333333,
+      "last100": 56.666666666666664,
+      "eval_win": 56.333333333333336,
+      "eval_sd": 7.505553499465135,
+      "eval_by_seed": [
+        64.0,
+        56.00000000000001,
+        49.0
+      ],
+      "damage_advantage": 0.2298623081709276,
+      "damage_sd": 0.06747220846722905,
+      "mean_updates": 28.60666666666667,
+      "mean_backprop_ms": 0.10407422055555554
+    },
+    "warm_g0_n1": {
+      "gamma": 0,
+      "replay": 1,
+      "warm": true,
+      "train_win": 64.27777777777779,
+      "first100": 56.333333333333336,
+      "last100": 68.0,
+      "eval_win": 67.5,
+      "eval_sd": 8.660254037844387,
+      "eval_by_seed": [
+        62.5,
+        77.5,
+        62.5
+      ],
+      "damage_advantage": 0.33934215251404704,
+      "damage_sd": 0.05070778159607861,
+      "mean_updates": 31.520555555555557,
+      "mean_backprop_ms": 0.11109817055555556
+    },
+    "warm_g05_n1": {
+      "gamma": 0.5,
+      "replay": 1,
+      "warm": true,
+      "train_win": 66.72222222222221,
+      "first100": 62.333333333333336,
+      "last100": 66.33333333333333,
+      "eval_win": 70.83333333333333,
+      "eval_sd": 5.619905100029122,
+      "eval_by_seed": [
+        66.0,
+        69.5,
+        77.0
+      ],
+      "damage_advantage": 0.3441350459134244,
+      "damage_sd": 0.028986431557366615,
+      "mean_updates": 30.22666666666667,
+      "mean_backprop_ms": 0.10297821277777779
+    },
+    "warm_g09_n1": {
+      "gamma": 0.9,
+      "replay": 1,
+      "warm": true,
+      "train_win": 64.33333333333333,
+      "first100": 61.0,
+      "last100": 67.66666666666667,
+      "eval_win": 60.666666666666664,
+      "eval_sd": 2.0207259421636903,
+      "eval_by_seed": [
+        59.5,
+        63.0,
+        59.5
+      ],
+      "damage_advantage": 0.24251862827306156,
+      "damage_sd": 0.03563773687862798,
+      "mean_updates": 28.295555555555556,
+      "mean_backprop_ms": 0.09661250722222221
+    },
+    "warm_g099_n1": {
+      "gamma": 0.99,
+      "replay": 1,
+      "warm": true,
+      "train_win": 58.888888888888886,
+      "first100": 57.0,
+      "last100": 56.666666666666664,
+      "eval_win": 61.666666666666664,
+      "eval_sd": 1.5275252316519465,
+      "eval_by_seed": [
+        60.0,
+        63.0,
+        62.0
+      ],
+      "damage_advantage": 0.25631364467219164,
+      "damage_sd": 0.007338946909104515,
+      "mean_updates": 27.298888888888893,
+      "mean_backprop_ms": 0.09649002722222223
+    },
+    "warm_g095_n4": {
+      "gamma": 0.95,
+      "replay": 4,
+      "warm": true,
+      "train_win": 60.88888888888889,
+      "first100": 58.0,
+      "last100": 68.66666666666667,
+      "eval_win": 69.66666666666667,
+      "eval_sd": 8.504900548115383,
+      "eval_by_seed": [
+        78.0,
+        70.0,
+        61.0
+      ],
+      "damage_advantage": 0.3382632799585445,
+      "damage_sd": 0.0747105345265424,
+      "mean_updates": 116.48777777777777,
+      "mean_backprop_ms": 0.3040450244444444
+    },
+    "warm_g095_n16": {
+      "gamma": 0.95,
+      "replay": 16,
+      "warm": true,
+      "train_win": 55.166666666666664,
+      "first100": 54.333333333333336,
+      "last100": 59.0,
+      "eval_win": 41.666666666666664,
+      "eval_sd": 19.5021366350801,
+      "eval_by_seed": [
+        28.000000000000004,
+        64.0,
+        33.0
+      ],
+      "damage_advantage": 0.10999923681450337,
+      "damage_sd": 0.1576311372526232,
+      "mean_updates": 468.59999999999997,
+      "mean_backprop_ms": 1.0982691877777777
+    },
+    "warm_g095_n32": {
+      "gamma": 0.95,
+      "replay": 32,
+      "warm": true,
+      "train_win": 54.5,
+      "first100": 54.0,
+      "last100": 58.333333333333336,
+      "eval_win": 65.83333333333333,
+      "eval_sd": 17.651723239767083,
+      "eval_by_seed": [
+        47.0,
+        82.0,
+        68.5
+      ],
+      "damage_advantage": 0.2439375245216304,
+      "damage_sd": 0.11052805140697246,
+      "mean_updates": 950.8672222222222,
+      "mean_backprop_ms": 2.1384312716666667
+    }
+  },
+  "experiment": {
+    "engine": "Classic Robocode 1.9.5.6",
+    "opponent": "sample.SpinBot",
+    "battlefield": [
+      800,
+      600
+    ],
+    "rounds": 600,
+    "evaluation": 200,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "conditions": [
+      [
+        "warm_g095_n1",
+        0.95,
+        1,
+        true
+      ],
+      [
+        "cold_g095_n1",
+        0.95,
+        1,
+        false
+      ],
+      [
+        "warm_g0_n1",
+        0,
+        1,
+        true
+      ],
+      [
+        "warm_g05_n1",
+        0.5,
+        1,
+        true
+      ],
+      [
+        "warm_g09_n1",
+        0.9,
+        1,
+        true
+      ],
+      [
+        "warm_g099_n1",
+        0.99,
+        1,
+        true
+      ],
+      [
+        "warm_g095_n4",
+        0.95,
+        4,
+        true
+      ],
+      [
+        "warm_g095_n16",
+        0.95,
+        16,
+        true
+      ],
+      [
+        "warm_g095_n32",
+        0.95,
+        32,
+        true
+      ]
+    ],
+    "pretrained_sha256": "139401ea21d76c8fa1bb952ad308ed660da3e5af84f01bb50f400be2b56db26d",
+    "selected": {
+      "hidden": "16",
+      "lr": "0.01000000",
+      "momentum": "0.9",
+      "seed": "2",
+      "train_rmse": "1.49191461",
+      "val_rmse": "1.57386177",
+      "test_rmse": "1.58053747",
+      "mean_val_rmse": "1.57114638"
+    },
+    "epsilon_train": 0.1,
+    "epsilon_eval": 0,
+    "alpha": 0.1,
+    "macro_ticks": 16
+  },
+  "validation": {
+    "valid": true,
+    "analyzed_rounds": 22200,
+    "completed_phases": 57,
+    "archived_attempts": 60,
+    "archived_failed_attempts": 3,
+    "pretrained_sha256": "139401ea21d76c8fa1bb952ad308ed660da3e5af84f01bb50f400be2b56db26d"
+  }
+}

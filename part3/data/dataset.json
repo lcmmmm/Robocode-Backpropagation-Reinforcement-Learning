@@ -1,0 +1,29 @@
+{
+  "source": "q_dense_e01_seed0.lut",
+  "sha256": "790ec6e5517223927a396b1b463ea3ab5fe94970d446e819320471d5ad6aaf68",
+  "all_entries": 1296,
+  "visited_entries": 987,
+  "visited_states": 216,
+  "split_rows": {
+    "train": 675,
+    "val": 155,
+    "test": 157
+  },
+  "state_split_seed": 42,
+  "energy_centres": [
+    15,
+    50,
+    85
+  ],
+  "distance_centres": [
+    100,
+    300,
+    600
+  ],
+  "wall_centres": {
+    "near": 40,
+    "far": 190
+  },
+  "q_scale": 20,
+  "note": "Unvisited Q=0 entries are unknown estimates, excluded from supervised targets; bin centres reconstruct representative states only."
+}

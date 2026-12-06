@@ -1,0 +1,12 @@
+Delivered experiments: Classic Robocode 1.9.5.6, sample.SpinBot, 800x600.
+Runtime: Linux, OpenJDK 21.0.13. Compiler: ECJ 3.37.0, Java 17 target.
+User execution guide: Windows PowerShell, JDK 17, Python 3.11+.
+Windows execution was not independently tested in this workspace.
+Offline: 54 trials, up to 400 epochs, fixed state-grouped split seed 42.
+Online: 22,200 analyzed rounds; 57 complete phases; 60 archived attempts.
+Three rejected attempts are retained in results/diagnostics and excluded from analysis.
+Checks: numerical gradients, continuous features, terminal targets, replay,
+learning, weight/momentum save/load and corrupt-file rejection passed.
+Smoke: 280 rounds completed; repeat invocation skipped all completed phases.
+Model and input-data SHA-256 digests are recorded in results/VALIDATION.json
+and data/dataset.json. See README.md for execution and analysis.

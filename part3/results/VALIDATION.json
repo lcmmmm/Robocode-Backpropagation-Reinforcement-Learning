@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "analyzed_rounds": 22200,
+  "completed_phases": 57,
+  "archived_attempts": 60,
+  "archived_failed_attempts": 3,
+  "pretrained_sha256": "139401ea21d76c8fa1bb952ad308ed660da3e5af84f01bb50f400be2b56db26d"
+}

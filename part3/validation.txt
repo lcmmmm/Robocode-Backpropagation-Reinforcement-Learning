@@ -1,0 +1,1 @@
+PASS: all-parameter gradients (max error 2.7755575615628914E-11), continuous features, cyclic bearing, terminal targets, replay eviction/update counts, learning, weights/momentum persistence, corrupt-file rejection

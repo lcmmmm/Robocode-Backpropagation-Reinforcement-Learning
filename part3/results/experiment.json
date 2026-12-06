@@ -1,0 +1,86 @@
+{
+  "engine": "Classic Robocode 1.9.5.6",
+  "opponent": "sample.SpinBot",
+  "battlefield": [
+    800,
+    600
+  ],
+  "rounds": 600,
+  "evaluation": 200,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "conditions": [
+    [
+      "warm_g095_n1",
+      0.95,
+      1,
+      true
+    ],
+    [
+      "cold_g095_n1",
+      0.95,
+      1,
+      false
+    ],
+    [
+      "warm_g0_n1",
+      0,
+      1,
+      true
+    ],
+    [
+      "warm_g05_n1",
+      0.5,
+      1,
+      true
+    ],
+    [
+      "warm_g09_n1",
+      0.9,
+      1,
+      true
+    ],
+    [
+      "warm_g099_n1",
+      0.99,
+      1,
+      true
+    ],
+    [
+      "warm_g095_n4",
+      0.95,
+      4,
+      true
+    ],
+    [
+      "warm_g095_n16",
+      0.95,
+      16,
+      true
+    ],
+    [
+      "warm_g095_n32",
+      0.95,
+      32,
+      true
+    ]
+  ],
+  "pretrained_sha256": "139401ea21d76c8fa1bb952ad308ed660da3e5af84f01bb50f400be2b56db26d",
+  "selected": {
+    "hidden": "16",
+    "lr": "0.01000000",
+    "momentum": "0.9",
+    "seed": "2",
+    "train_rmse": "1.49191461",
+    "val_rmse": "1.57386177",
+    "test_rmse": "1.58053747",
+    "mean_val_rmse": "1.57114638"
+  },
+  "epsilon_train": 0.1,
+  "epsilon_eval": 0,
+  "alpha": 0.1,
+  "macro_ticks": 16
+}

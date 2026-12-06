@@ -1,0 +1,2 @@
+hidden,lr,momentum,seed,train_rmse,val_rmse,test_rmse,mean_val_rmse
+16,0.01000000,0.9,2,1.49191461,1.57386177,1.58053747,1.57114638

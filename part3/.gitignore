@@ -1,0 +1,15 @@
+/classes/
+/runner/
+/sample_classes/
+/work/
+/smoke/
+/my_results/
+/figures/
+__pycache__/
+*.class
+/*.tex
+/*.pdf
+/*.aux
+/*.log
+/*.out
+/*.synctex.gz
